@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Menu.css">
+    <link rel="stylesheet" href="cProjetos.css">
+    <title>Cadastro de Projetos</title>
+</head>
+<body>
+
+
+    <header>
+        <nav class="nav-menu">
+            <ul class="lista-menu">
+                <li><a href="cProjeto.html">Cadastro Projetos</a></li>
+                <li><a href="index.html">Cadastro Alunos</a></li>
+                <li><a href="cTurmar.html">Cadastro Turmas</a></li>
+                <li><a href="cProjeto.html">Listagem Projetos</a></li>
+                <li><a href="lAluno.html">Listagem Alunos</a></li>
+                <li><a href="lTurma.html">Listagem Turmas</a></li>
+                <li><a href="Portifolio.html">Seu Portfolio</a></li>
+                <li><a href="#">Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container-cadastro">
+        <div class="card-formulario">
+            <h1>Cadastro de Projeto</h1>
+
+            <form action="#" method="post">
+                
+                <div class="campo-grupo">
+                    <label for="Titulo">Título</label>
+                    <input type="text" id="Titulo" name="Titulo" placeholder="Digite o título do projeto" required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="Descricao">Descrição</label>
+                    <textarea id="Descricao" name="Descricao" rows="4" placeholder="Descreva o projeto..." required></textarea>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="Tecnologias">Tecnologias</label>
+                    <input type="text" id="Tecnologias" name="Tecnologias" placeholder="Ex.: HTML, CSS, C#, JavaScript" required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="LinkdeAcesso">Link de Acesso</label>
+                    <input type="url" id="LinkdeAcesso" name="LinkdeAcesso" placeholder="https://github.com/seu-usuario/projeto">
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="LinkdeVideo">Link de Vídeo</label>
+                    <input type="url" id="LinkdeVideo" name="LinkdeVideo" placeholder="https://youtube.com/...">
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="Imagem">Link da Imagem</label>
+                    <input type="url" id="Imagem" name="Imagem" placeholder="https://exemplo.com/imagem-do-projeto.png">
+                </div>
+
+                <button type="submit" class="btn-cadastrar">Cadastrar</button>
+
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>
+</html>

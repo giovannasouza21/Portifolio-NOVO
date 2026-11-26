@@ -1,0 +1,137 @@
+:root {
+    --vanilla: #D8BCA6;
+    --caramel: #A87743;
+    --almond: #B79A7F;
+    --coffee: #6D3914;
+    --mocca: #84593D;
+    --espresso: #4C2808;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--vanilla);
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    padding-top: 90px;
+    padding-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.container-cadastro {
+    width: 100%;
+    max-width: 540px;
+    padding: 0 18px;
+}
+
+.card-formulario {
+    background-color: #ffffff;
+    border: 2px solid var(--coffee);
+    border-radius: 12px;
+    padding: 35px 38px;
+    box-shadow: 0 4px 12px rgba(76, 40, 8, 0.12);
+}
+
+.card-formulario h1 {
+    text-align: center;
+    color: var(--espresso);
+    font-size: 1.85rem;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+
+.campo-grupo {
+    margin-bottom: 16px;
+}
+
+.campo-grupo label {
+    display: block;
+    color: var(--coffee);
+    font-size: 0.92rem;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.campo-grupo input[type="text"],
+.campo-grupo input[type="url"],
+.campo-grupo textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--almond);
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: var(--espresso);
+    background-color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.campo-grupo input:focus,
+.campo-grupo textarea:focus {
+    border-color: var(--coffee);
+}
+
+.campo-grupo textarea {
+    resize: vertical;
+}
+
+.btn-cadastrar {
+    width: 100%;
+    background-color: var(--coffee);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 13px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background-color 0.2s;
+}
+
+.btn-cadastrar:hover {
+    background-color: var(--espresso);
+}
+
+
+@media (max-width: 850px) {
+    body {
+        padding-top: 130px;
+    }
+
+    .nav-menu {
+        padding: 10px 8px;
+    }
+
+    .lista-menu {
+        width: 100% !important;
+        flex-wrap: wrap;
+        gap: 8px 14px;
+        justify-content: center;
+    }
+
+    .lista-menu a {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 500px) {
+    body {
+        padding-top: 145px;
+    }
+
+    .card-formulario {
+        padding: 25px 20px;
+    }
+
+    .card-formulario h1 {
+        font-size: 1.5rem;
+    }
+}
